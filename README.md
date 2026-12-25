@@ -12,7 +12,7 @@ Covers UI & design craft, React/Next.js/Vercel engineering, macOS/Swift, Flutter
 
 | Skill | What it does | Activation |
 |-------|-------------|------------|
-| [atmospheric-craft-ui](skills/atmospheric-craft-ui/SKILL.md) | Non-slop atmospheric websites modeled on Allot, Tide, ClaudeFM, and ui-links — editorial serif + geometric sans + mono typography, painterly heroes, framed product stages | Explicit only |
+| [atmospheric-craft-ui](skills/atmospheric-craft-ui/SKILL.md) | Non-slop atmospheric websites — editorial serif + geometric sans + mono typography, painterly heroes, framed product stages | Explicit only |
 | [aidesigner-frontend](skills/aidesigner-frontend/SKILL.md) | Create or redesign landing pages, dashboards, and marketing UIs in `enhance`, `clone`, or `inspire` modes | Auto |
 | [capy](skills/capy/SKILL.md) | Scans React/Next.js codebases to extract real CSS tokens, discover used components, and build a `/preview` route without hallucinating | Auto |
 | [design-to-motion](skills/design-to-motion/SKILL.md) | Turns static designs (Figma, dashboards, cards, app screens) into pixel-exact looping motion HTML replicas + MP4/GIF exports | Auto |
