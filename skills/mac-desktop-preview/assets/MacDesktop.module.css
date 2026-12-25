@@ -1,0 +1,73 @@
+/* Tide's 16:10 stage with a right-anchored menu extra. */
+.desktop {
+
+  position:relative;
+  isolation:isolate;
+  width:100%;
+  display:flow-root;
+  padding-bottom:3%;
+  color:white;
+  container-type:inline-size;
+  overflow:hidden;
+  border-radius:clamp(14px,2vw,28px);
+  box-shadow:0 0 0 1px #20151526,0 40px 80px -40px #20151555;
+}
+.wallpaper {position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;z-index:-1}
+/* Scale the menu as one 2400 × 72 strip. The two clusters stay at the edges. */
+.menubar {
+  position:relative;height:3cqw;
+  font:500 1.04cqw/1 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;
+  letter-spacing:-.025em;text-shadow:0 1px 3px #00142655;
+}
+.finder,.status {position:absolute;inset-block:0;display:flex;align-items:center}
+.finder {left:1.55%;gap:1.65cqw}
+.finder svg {width:1.12cqw;height:1.12cqw}
+.finder b {font-weight:700}
+.status {right:0;width:30.83333%;gap:1.25cqw;white-space:nowrap}
+.status svg {width:18.75cqw;flex:none}
+.status svg g:last-child {filter:drop-shadow(0 0 3px #6fc6ff)}
+/* A menu extra belongs immediately before the system status group. */
+.menubar,.popover {--anchor:32.5cqw}
+.menubar button {
+  position:absolute;top:50%;right:var(--anchor);transform:translate(50%,-50%);
+  display:grid;place-items:center;width:clamp(28px,2.6cqw,36px);height:80%;
+  background:transparent;border:none;border-radius:6px;color:white;cursor:pointer;padding:0;
+}
+.menubar button svg {width:clamp(15px,1.4cqw,19px)}
+.menubar button:hover,.menubar button[aria-expanded=true] {background:#ffffff38}
+.menubar button:focus-visible {outline:2px solid white;outline-offset:-2px}
+.popover {
+  --center:min(50cqw,max(216px,var(--anchor)));
+  position:relative;width:min(400px,94%);margin-top:10px;
+  left:calc(100% - var(--center));transform:translateX(-50%);
+  background:#090909;border-radius:12px;
+  box-shadow:0 0 0 1px #ffffff38,0 14px 36px #0005,0 3px 8px #0003;
+}
+.popover::before {
+  content:"";position:absolute;top:-10px;width:24px;height:11px;
+  left:calc(50% + var(--center) - var(--anchor) - 12px);
+  background:inherit;clip-path:polygon(0 100%,15% 85%,44% 9%,50% 5%,56% 9%,85% 85%,100% 100%);
+}
+.popover[aria-hidden=true] {visibility:hidden}
+.desktop::before {content:"";float:left;width:0;padding-top:59.5%}
+@container(max-width:1000px) {
+  .menubar {height:32px;font-size:12px}
+  .menubar,.popover {--anchor:328px}
+  .finder {gap:14px}
+  .finder svg {width:13px;height:13px}
+  .status {width:310px;gap:9px}
+  .status svg {width:183px}
+}
+@container(max-width:750px) {
+  .finder span {display:none}
+  .status time {display:none}
+  .menubar,.popover {--anchor:233px}
+  .status {width:215px}
+  .status svg {width:201px}
+}
+@container(max-width:490px) {
+  .menubar,.popover {--anchor:38cqw}
+  .status {width:calc(38cqw - 16px);overflow:hidden;justify-content:flex-end;padding-right:6px}
+  .status svg {width:44cqw}
+  .extras {display:none}
+}

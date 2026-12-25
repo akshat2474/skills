@@ -1,0 +1,19 @@
+{
+  "name": "akshat-skills",
+  "owner": {
+    "name": "Akshat"
+  },
+  "metadata": {
+    "description": "Curated agent skills for design craft, React/Next.js/Vercel, Swift/macOS, Flutter, Android, security red-teaming, and workflow sharpening",
+    "version": "1.0.0",
+    "pluginRoot": "./skills"
+  },
+  "plugins": [
+    {
+      "name": "akshat-skills",
+      "source": ".",
+      "description": "Personal collection of 32 agent skills for UI craft, web/mobile engineering, visual QA, red-teaming, and code quality",
+      "version": "1.0.0"
+    }
+  ]
+}

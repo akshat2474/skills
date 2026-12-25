@@ -1,0 +1,32 @@
+{
+  "name": "akshat-skills",
+  "description": "Curated agent skills for UI design craft, React/Next.js/Vercel, macOS/Swift, Flutter, Android Compose, visual audits, red-teaming, and code quality.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Akshat",
+    "url": "https://github.com/akshat2474"
+  },
+  "repository": "https://github.com/akshat2474/skills",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "antigravity",
+    "claude-code",
+    "design",
+    "ui",
+    "design-system",
+    "react",
+    "nextjs",
+    "vercel",
+    "swift",
+    "macos",
+    "flutter",
+    "android",
+    "jetpack-compose",
+    "red-team",
+    "security",
+    "visual-audit",
+    "cyclomatic-complexity",
+    "sharpen"
+  ]
+}
